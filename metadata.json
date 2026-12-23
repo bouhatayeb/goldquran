@@ -1,0 +1,6 @@
+{
+  "name": "مِشكاة القرآن الذهبي",
+  "description": "عرض كامل كلمات وآيات القرآن الكريم بالرسم العثماني ولون ذهبي متألق في شريط متحرك من الأسفل إلى الأعلى على خلفية سوداء وحواشٍ إسلامية مزخرفة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
